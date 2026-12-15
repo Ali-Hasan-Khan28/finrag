@@ -1,4 +1,4 @@
-# ReportLens
+# Finrag
 
 Agentic RAG system over financial annual reports. Users upload or pick a
 report, ask questions, and get answers with verified, highlighted citations.
@@ -30,3 +30,4 @@ Read docs/requirements.md before planning any feature.
 - Keep changes small: one feature per branch
 - If a requirement is unclear, ask instead of guessing
 - Frontend package manager: pnpm only.
+- Python package manager: uv only.
