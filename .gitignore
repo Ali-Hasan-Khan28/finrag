@@ -227,6 +227,8 @@ __marimo__/
 node_modules/
 .next/
 out/
+*.tsbuildinfo
+coverage/
 
 # Env files
 .env.*
